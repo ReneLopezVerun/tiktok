@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+#ranking {
+    width: 500px;
+}
+
+#liveComments {
+    width: 300px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 10px;
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #222;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.user img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.user-content {
+    flex: 1;
+    text-align: left;
+    margin-left: 10px;
+}
+
+.comment {
+    font-size: 14px;
+    margin-top: 6px;
+    padding: 4px 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    word-break: break-word;
+}
+
+.position-1 {
+    background: gold;
+    color: black;
+}
+
+.live-comment {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.live-comment img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
